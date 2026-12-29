@@ -1,0 +1,7 @@
+target/
+node_modules/
+/models/
+*.log
+.env*
+.DS_Store
+opencode.json*
